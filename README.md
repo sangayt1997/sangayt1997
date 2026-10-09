@@ -1,7 +1,7 @@
 
 
 # 💫 About Me:
-👋 Hi, I’m Sangay Thinley
+👋 Hi, I’m Sangay Thinley.
 
 I’m a Senior Software Engineer (Frontend) from Bhutan 🇧🇹 with strong experience building modern, scalable web and mobile applications. I specialize in crafting clean, intuitive user interfaces and robust frontend architectures using React, React Native, and Next.js.
 
