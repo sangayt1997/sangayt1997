@@ -34,6 +34,7 @@ Tech Focus: JavaScript, TypeScript, React, Angular, Next.js, React Native, Flutt
 
 **Tech:** React, React Native, Angular, Svelte, Flutter, Next.js, Webpack and Tailwind CSS
 
+
 ---
 
 ### **Associate Software Engineer (Frontend)**  
@@ -44,6 +45,7 @@ Tech Focus: JavaScript, TypeScript, React, Angular, Next.js, React Native, Flutt
 
 **Tech:** Angular, React, TypeScript, Svelte, Flutter, Tailwind CSS and Next.js
 
+
 ---
 
 ### **Freelance Frontend Engineer**  
@@ -53,6 +55,7 @@ Tech Focus: JavaScript, TypeScript, React, Angular, Next.js, React Native, Flutt
 - Worked across multiple domains with a strong user-focused approach  
 
 **Tech:** React, React Native, Next.js, Firebase, Material UI, SCSS and Figma
+
 
 ---
 
