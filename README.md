@@ -11,7 +11,7 @@ On GitHub, you’ll find production-ready projects, personal experiments, and pr
 
 Tech Focus: JavaScript, TypeScript, React, Angular, Next.js, React Native, Flutter, Tailwind CSS<br>Interests: UI/UX engineering, performance optimization, scalable frontend systems<br>Open to: Collaboration, open-source contributions, and interesting frontend challenges
 
-## 🌐 Socials:
+## 🌐 Socials: 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sangay-thinley-47a92b23b) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/18950809) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/SangayT97) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sangaythinley1694@gmail.com) 
 
 ## 💼 Work Experience
